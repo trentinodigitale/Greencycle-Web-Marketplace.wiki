@@ -28,6 +28,6 @@ The system creates an import in a pending state and sends you to the import mana
 
 You will see a linux-like interface that shows you the progress of the import. When you return to the folder where you are importing (Test Map) you should see a number of objects equal to the rows you have in the spreadsheet. Take an object and verify that the remote ID is correct (in this way further imports of the same object are overwritten). The remote ID consists of the class identifier (location) and the string entered in the "remoteId" column.
 
-https://github.com/trentinodigitale/Greencycle-Web-Marketplace/blob/master/docs/pics/import_CSV_5.png
+![Pic 5](https://github.com/trentinodigitale/Greencycle-Web-Marketplace/blob/master/docs/pics/import_CSV_5.png)
 
 Updated: 15 January 2020
